@@ -1,3 +1,5 @@
+
+
 # hubot-fb
 [![NPM Version](https://badge.fury.io/js/hubot-fb.svg)](https://badge.fury.io/js/hubot-fb)
 [![Dependency Status](https://david-dm.org/chen-ye/hubot-fb.svg)](https://david-dm.org/chen-ye/hubot-fb)
@@ -22,7 +24,7 @@ A [Hubot](https://hubot.github.com) adapter for the [Facebook Messenger Platform
 
 
 ## Warnings
-This adapter will truncate messages longer than 320 characters (the maximum allowed by Facebook's API).  For alternate behavor, use a script like [hubot-chunkify](https://github.com/chen-ye/hubot-chunkify) or [hubot-longtext](https://github.com/ClaudeBot/hubot-longtext)
+This adapter will truncate messages longer than 320 characters (the maximum allowed by Facebook's API).  For alternate behavior, use a script like [hubot-chunkify](https://github.com/chen-ye/hubot-chunkify) or [hubot-longtext](https://github.com/ClaudeBot/hubot-longtext)
 
 If you update a webhook, allow up to 10 minutes for Facebook to propagate your webhook, then it will start posting to the new webhook url.
 
@@ -118,5 +120,4 @@ module.exports = (robot) ->
       res.send "http://wallpaper.ultradownloads.com.br/275633_Papel-de-Parede-Meme-Okay-Face_1600x1200.jpg"
 ```
 
-Of course, postbacks can do anything in your application—not just trigger responses.  
-
+Of course, postbacks can do anything in your application—not just trigger responses.
